@@ -2,7 +2,7 @@
 services:
   wazuh-agent:
     # Docker Hub publishes wazuh-agent images from 4.13 on; keep the agent no newer than your manager.
-    image: wazuh/wazuh-agent:4.14.11@sha256:0e69a5d12bc29b79585973392e691b5c10f5adff84232051d05e8b74156d035f
+    image: wazuh/wazuh-agent:4.14.11@sha256:24b5a0e2352e993ef2ef928c43964625dae12a3a39521feaefbffee419955554
     container_name: dvwa-wazuh-agent
     restart: unless-stopped
     depends_on:
