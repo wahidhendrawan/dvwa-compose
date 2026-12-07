@@ -5,7 +5,7 @@
 services:
   db:
     # MariaDB 11.4.5 multi-arch manifest (amd64/arm64)
-    image: mariadb:11.4.5@sha256:49117dcc565cf51aa57ac5fca59ab31213402ff0eae6ffc13c46a37b938f7e4b
+    image: mariadb:13.1.2@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
     container_name: dvwa-db
     restart: unless-stopped
     environment:
